@@ -41,12 +41,12 @@
       "snapshot": "2026-07-07"
     },
     "2026": {
-      "atualizado_em": "2026-11-28T12:38:53+00:00",
-      "etag": "a5975c3d3fe8eba8e152a665dbb4b6d1",
-      "last_modified": "Sat, 28 Nov 2026 08:08:26 GMT",
-      "linhas_nacional": 147428,
-      "linhas_ride": 754,
-      "snapshot": "2026-11-23"
+      "atualizado_em": "2026-12-05T12:50:50+00:00",
+      "etag": "775ce55234d88a60003851e048611142",
+      "last_modified": "Sat, 05 Dec 2026 08:08:31 GMT",
+      "linhas_nacional": 150133,
+      "linhas_ride": 760,
+      "snapshot": "2026-11-29"
     }
   }
 }
